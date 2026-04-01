@@ -6,4 +6,19 @@ describe "scoring bowling" do
     result = score("1")
     expect(result).to eq(1)
   end
+
+  it "scores two when you knock down two pins" do
+    result = score("2")
+    expect(result).to eq(2)
+  end
+
+  it "scores three when you knock down three pins" do
+    result = score("3")
+    expect(result).to eq(3)
+  end
+
+    it "scores three when you knock down three pins" do
+    result = score("3")
+    expect(result).to eq(3)
+  end
 end
